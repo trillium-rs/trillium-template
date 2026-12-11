@@ -400,6 +400,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "coarsetime"
+version = "0.1.39"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4fac4e93cbc186356a9c9ba9e78f934bf370c92c1ec80969b32687c192928b41"
+dependencies = [
+ "libc",
+ "wasix",
+ "wasm-bindgen",
+]
+
+[[package]]
 name = "colorchoice"
 version = "1.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1747,23 +1758,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b9be42f50aa861c555654aa3a37f52f4b1074bacf4e48fe0ef7fa584e80f1f0f"
 
 [[package]]
-name = "smartcow"
-version = "0.2.1"
+name = "socket2"
+version = "0.6.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "656fcb1c1fca8c4655372134ce87d8afdf5ec5949ebabe8d314be0141d8b5da2"
+checksum = "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
 dependencies = [
- "smartstring",
-]
-
-[[package]]
-name = "smartstring"
-version = "1.0.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3fb72c633efbaa2dd666986505016c32c3044395ceaf881518399d2f4127ee29"
-dependencies = [
- "autocfg",
- "static_assertions",
- "version_check",
+ "libc",
+ "windows-sys",
 ]
 
 [[package]]
@@ -2121,11 +2122,13 @@ dependencies = [
 
 [[package]]
 name = "trillium-http"
-version = "1.7.0"
+version = "1.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86fa0336aec1e7204410bc538c53271f9581311387945ac4d1c0ac99a9d596bd"
+checksum = "f05a4081779b88577300a87e81145d030d0edc130ff3c6f2221b8f8c89e834e4"
 dependencies = [
  "atomic-waker",
+ "coarsetime",
+ "compact_str",
  "encoding_rs",
  "event-listener",
  "fastrand",
@@ -2133,17 +2136,16 @@ dependencies = [
  "futures-lite",
  "hashbrown 0.17.1",
  "httpdate",
+ "itoa",
  "log",
  "memchr",
  "mime",
  "pin-project-lite",
  "smallvec",
- "smartcow",
- "smartstring",
  "swansong",
  "sync_wrapper",
  "thiserror",
- "trillium-macros 0.1.0",
+ "trillium-macros 0.2.0",
  "type-set",
 ]
 
@@ -2220,9 +2222,9 @@ dependencies = [
 
 [[package]]
 name = "trillium-server-common"
-version = "0.7.12"
+version = "0.7.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc17bdff17cb1869a68d81aa9112e01b3df7bd58af4e598be58a54fb334412b9"
+checksum = "cff6288263bb75c7efe769c7ea65580e71ae4b303b0b1535281da8892c502e1d"
 dependencies = [
  "async-channel",
  "async_cell",
@@ -2243,9 +2245,9 @@ dependencies = [
 
 [[package]]
 name = "trillium-smol"
-version = "0.7.0"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b33886ac313a66d70c2b06c0ff22050a4047fd082d782618f56ecc62783186f2"
+checksum = "b68621dab7e98a786b0e595f8d4e3939843821961a893963e88e03ab4fbf1d95"
 dependencies = [
  "async-executor",
  "async-global-executor",
@@ -2256,9 +2258,10 @@ dependencies = [
  "futures-lite",
  "log",
  "signal-hook",
+ "socket2",
  "trillium",
  "trillium-http",
- "trillium-macros 0.1.0",
+ "trillium-macros 0.2.0",
  "trillium-server-common",
 ]
 
@@ -2377,6 +2380,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487"
 dependencies = [
  "wit-bindgen",
+]
+
+[[package]]
+name = "wasix"
+version = "0.13.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ae86f02046da16a333a9129d31451423e1657737ecdafed4193838a5f54c5cfe"
+dependencies = [
+ "wasi",
 ]
 
 [[package]]
