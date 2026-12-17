@@ -2264,9 +2264,9 @@ dependencies = [
 
 [[package]]
 name = "trillium-testing"
-version = "0.10.2"
+version = "0.10.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ae16f51f67e114a17665186b83068f9c6c9f230a593117d97f5586f2922591d9"
+checksum = "dad50de21b438c255467ae1e52dec459cbf753c85b3e13e06b08b8eff4c9772d"
 dependencies = [
  "async-channel",
  "async-dup",
@@ -2284,7 +2284,7 @@ dependencies = [
  "trillium",
  "trillium-client",
  "trillium-http",
- "trillium-macros 0.1.0",
+ "trillium-macros 0.2.0",
  "trillium-server-common",
  "trillium-smol",
  "url",
