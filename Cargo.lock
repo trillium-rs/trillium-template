@@ -2211,9 +2211,9 @@ dependencies = [
 
 [[package]]
 name = "trillium-router"
-version = "0.6.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72a35b4b6944896c1cd6e80ffd56364af3be426242b42fe0effd7e18429768cd"
+checksum = "4710d89f48ad1ce1b103fa76707e7ce0a0f5c64749863eb4bc89b45f4545c377"
 dependencies = [
  "log",
  "routefinder",
