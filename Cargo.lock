@@ -2029,9 +2029,9 @@ dependencies = [
 
 [[package]]
 name = "trillium"
-version = "1.5.0"
+version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "29729ef341091804bcd86fbe0b2e9d92f769f3384474ed288c21351965b7d922"
+checksum = "400dd6d98ba85fbb2a3be55d4c5b6be6b0031d70820da8ee72630ee084b861dd"
 dependencies = [
  "fieldwork",
  "futures-lite",
